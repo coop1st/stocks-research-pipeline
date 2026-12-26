@@ -18,6 +18,7 @@ AAPL,Apple Inc. - Common Stock,NASDAQ,common_stock,0000320193
 AARD,"Aardvark Therapeutics, Inc. - Common Stock",NASDAQ,common_stock,0001774857
 AASE,Agassi Sports Entertainment Corp. - Common stock,NASDAQ,common_stock,0000930245
 AAT,"American Assets Trust, Inc. Common Stock",NYSE,common_stock,0001500217
+AATD,"Serapha Bio, Inc. - Common Stock",NASDAQ,common_stock,0001782303
 AAUC,Allied Gold Corporation Common Shares,NYSE,common_stock,0001993344
 ABAT,American Battery Technology Company - Common Stock,NASDAQ,common_stock,0001576873
 ABBV,AbbVie Inc. Common Stock,NYSE,common_stock,0001551152
@@ -181,7 +182,7 @@ AIIO,Robo.ai Inc. - Class B Ordinary Shares,NASDAQ,common_stock,0001932737
 AIIR,Air Global PLC - Ordinary shares,NASDAQ,common_stock,0002097725
 AIM,AIM ImmunoTech Inc. Common Stock,NYSE American,common_stock,0000946644
 AIMD,"Ainos, Inc. - Common Stock",NASDAQ,common_stock,0001014763
-AIN,Albany International Corporation Common Stock,NYSE,common_stock,0000819793
+AIN,"Albany Innovative Materials, Inc. Class A Common Stock",NYSE,common_stock,0000819793
 AIO,Virtus Artificial Intelligence & Technology Opportunities Fund Common Shares of Beneficial Interest,NYSE,common_stock,0001778114
 AIOK,AI OKTO CORP. - Common Stock,NASDAQ,common_stock,0002095591
 AIOS,AIOS Tech Inc. - Class A Common Shares,NASDAQ,common_stock,0001603993
@@ -612,7 +613,6 @@ BCAT,BlackRock Capital Allocation Term Trust Common Shares of Beneficial Interes
 BCAX,Bicara Therapeutics Inc. - Common Stock,NASDAQ,common_stock,0002023658
 BCBP,"BCB Bancorp, Inc. (NJ) - Common Stock",NASDAQ,common_stock,0001228454
 BCC,"Boise Cascade, L.L.C. Common Stock",NYSE,common_stock,0001328581
-BCCQ,Bleichroeder Acquisition Corp. III - Class A Ordinary Shares,NASDAQ,common_stock,0002128045
 BCDA,"BioCardia, Inc. - Common Stock",NASDAQ,common_stock,0000925741
 BCE,"BCE, Inc. Common Stock",NYSE,common_stock,0000718940
 BCG,"Binah Capital Group, Inc. - Common Stock",NASDAQ,common_stock,0001953984
@@ -653,7 +653,7 @@ BELFA,Bel Fuse Inc. - Class A Common Stock,NASDAQ,common_stock,0000729580
 BELFB,Bel Fuse Inc. - Class B Common Stock,NASDAQ,common_stock,0000729580
 BEN,"Franklin Templeton, Inc. Common Stock",NYSE,common_stock,0000038777
 BENF,Beneficient - Class A Common Stock,NASDAQ,common_stock,0001775734
-BEPC,Brookfield Renewable Corporation Brookfield Renewable Corporation Class A Subordinate Voting Shares,NYSE,common_stock,0001791863
+BEP,Brookfield Renewable Partners Inc. Class A Subordinate Voting Shares,NYSE,common_stock,0002154631
 BESS,Bimergen Energy Corporation Common Stock,NYSE American,common_stock,0001066764
 BETA,"Beta Technologies, Inc. Class A Common Stock",NYSE,common_stock,0001784570
 BETR,Better Home & Finance Holding Company - Class A Common Stock,NASDAQ,common_stock,0001835856
@@ -794,7 +794,6 @@ BOE,Blackrock Enhanced Global Dividend Trust Common Shares of Beneficial Interes
 BOF,BranchOut Food Inc. - Common Stock,NASDAQ,common_stock,0001962481
 BOH,Bank of Hawaii Corporation Common Stock,NYSE,common_stock,0000046195
 BOKF,BOK Financial Corporation - Common Stock,NASDAQ,common_stock,0000875357
-BOLD,"Boundless Bio, Inc. - Common Stock",NASDAQ,common_stock,0001782303
 BOLT,"Bolt Biotherapeutics, Inc. - Common Stock",NASDAQ,common_stock,0001641281
 BON,Bon Natural Life Limited - Class A Ordinary Shares,NASDAQ,common_stock,0001816815
 BOOM,DMC Global Inc. - Common Stock,NASDAQ,common_stock,0000034067
@@ -812,7 +811,6 @@ BPRE,Bluerock Private Real Estate Fund Common Shares of Beneficial Interest,NYSE
 BPRN,"Princeton Bancorp, Inc. - Common Stock",NASDAQ,common_stock,0001913971
 BQ,Boqii Holding Limited Class A Ordinary Shares,NYSE American,common_stock,0001815021
 BR,"Broadridge Financial Solutions, Inc. Common Stock",NYSE,common_stock,0001383312
-BRAG,Bragg Gaming Group Inc. - Common Shares,NASDAQ,common_stock,0001867834
 BRAI,Braiin Limited - Common Stock,NASDAQ,common_stock,0002076975
 BRBI,BRBI BR Partners S.A. - ADSs,NASDAQ,common_stock,0002058601
 BRBR,"BellRing Brands, Inc. Common Stock",NYSE,common_stock,0001772016
@@ -926,7 +924,6 @@ C,"Citigroup, Inc. Common Stock",NYSE,common_stock,0000831001
 CAAP,Corporacion America Airports SA Common Shares,NYSE,common_stock,0001717393
 CAAS,"China Automotive Systems, Inc. - Ordinary Share",NASDAQ,common_stock,0002037400
 CABA,"Cabaletta Bio, Inc. - Common Stock",NASDAQ,common_stock,0001759138
-CABO,"Cable One, Inc. Common Stock",NYSE,common_stock,0001632127
 CABR,"Caring Brands, Inc. - Common Stock",NASDAQ,common_stock,0002020737
 CAC,Camden National Corporation - Common Stock,NASDAQ,common_stock,0000750686
 CACC,Credit Acceptance Corporation - Common Stock,NASDAQ,common_stock,0000885550
@@ -1098,7 +1095,6 @@ CHH,"Choice Hotels International, Inc. Common Stock",NYSE,common_stock,000104631
 CHI,Calamos Convertible Opportunities and Income Fund - Closed End Fund,NASDAQ,common_stock,0001171471
 CHKP,Check Point Software Technologies Ltd. - Ordinary Shares,NASDAQ,common_stock,0001015922
 CHMG,Chemung Financial Corp  - Common Stock,NASDAQ,common_stock,0000763563
-CHMI,Cherry Hill Mortgage Investment Corporation Common Stock,NYSE,common_stock,0001571776
 CHNR,"China Natural Resources, Inc. - Common Shares",NASDAQ,common_stock,0000793628
 CHOW,ChowChow Cloud International Holdings Limited Ordinary Shares,NYSE American,common_stock,0002041829
 CHPG,ChampionsGate Acquisition Corporation - Class A Ordinary Share,NASDAQ,common_stock,0002024460
@@ -1312,7 +1308,6 @@ CRGO,Freightos Limited - Ordinary shares,NASDAQ,common_stock,0001927719
 CRGY,Crescent Energy Company Class A Common Stock,NYSE,common_stock,0001866175
 CRH,CRH PLC Ordinary Shares,NYSE,common_stock,0000849395
 CRI,"Carter's, Inc. Common Stock",NYSE,common_stock,0001060822
-CRIS,"Curis, Inc. - Common Stock",NASDAQ,common_stock,0001108205
 CRK,"Comstock Resources, Inc. Common Stock",NYSE,common_stock,0000023194
 CRL,"Charles River Laboratories International, Inc. Common Stock",NYSE,common_stock,0001100682
 CRM,"Salesforce, Inc. Common Stock",NYSE,common_stock,0001108524
@@ -1346,7 +1341,6 @@ CSPI,CSP Inc. - Common Stock,NASDAQ,common_stock,0000356037
 CSQ,Calamos Strategic Total Return Fund - Closed End Fund,NASDAQ,common_stock,0001275214
 CSQR,"Csquare, Inc. Common Stock",NYSE,common_stock,0002105398
 CSR,D/B/A Centerspace Common Stock,NYSE,common_stock,0000798359
-CSTE,Caesarstone Ltd. - Ordinary Shares,NASDAQ,common_stock,0001504379
 CSTL,"Castle Biosciences, Inc. - Common stock",NASDAQ,common_stock,0001447362
 CSTM,Constellium SE Ordinary Shares (France),NYSE,common_stock,0001563411
 CSV,"Carriage Services, Inc. Common Stock",NYSE,common_stock,0001016281
@@ -1745,6 +1739,7 @@ EMR,Emerson Electric Company Common Stock,NYSE,common_stock,0000032604
 ENB,Enbridge Inc Common Stock,NYSE,common_stock,0000895728
 ENGN,enGene Therapeutics Inc. - Common Stock,NASDAQ,common_stock,0001980845
 ENGS,Energys Group Limited - Ordinary Shares,NASDAQ,common_stock,0001971828
+ENGY,"Expion Energy, Inc. - Common Stock",NASDAQ,common_stock,0001894954
 ENHA,Enhanced Group Inc. Class A Common Stock,NYSE,common_stock,0001956439
 ENIC,Enel Chile S.A. American Depositary Shares (Each representing 50 shares of Common Stock),NYSE,common_stock,0001659939
 ENJ,"Entergy New Orleans, LLC First Mortgage Bonds, 5.0% Series due December 1, 2052",NYSE,common_stock,0000071508
@@ -2765,6 +2760,7 @@ IPVV,"InterPrivate Investment Partners V, Inc. - Class A Ordinary Shares",NASDAQ
 IPW,iPower Inc. - Common Stock,NASDAQ,common_stock,0001830072
 IPWR,Ideal Power Inc. - Common Stock,NASDAQ,common_stock,0001507957
 IPX,IperionX Limited - American Depositary Share,NASDAQ,common_stock,0001898601
+IPXX,Inflection Point Mach X Bleichroeder Corp - Class A Ordinary Shares,NASDAQ,common_stock,
 IQ,"iQIYI, Inc. - American Depositary Shares",NASDAQ,common_stock,0001722608
 IQI,Invesco Quality Municipal Income Trust Common Stock,NYSE,common_stock,0000885125
 IQMX,IQM Quantum Computers Oyj - American Depositary Shares,NASDAQ,common_stock,0002113060
@@ -3028,7 +3024,6 @@ LASR,"nLIGHT, Inc. - Common Stock",NASDAQ,common_stock,0001124796
 LATA,Galata Acquisition Corp. II - Class A Ordinary Shares,NASDAQ,common_stock,0002076427
 LAUR,"Laureate Education, Inc. - Common Stock",NASDAQ,common_stock,0000912766
 LAW,"CS Disco, Inc. Common Stock",NYSE,common_stock,0001625641
-LAWR,"Robot Consulting Co., Ltd. - ADS",NASDAQ,common_stock,0002007599
 LAZ,"Lazard, Inc. Common Stock",NYSE,common_stock,0001311370
 LB,LandBridge Corporation Class A Common Stock,NYSE,common_stock,0001995807
 LBGJ,Li Bang International Corporation Inc. - Class A Ordinary Shares,NASDAQ,common_stock,0001896425
@@ -3165,7 +3160,6 @@ LPX,Louisiana-Pacific Corporation Common Stock,NYSE,common_stock,0000060519
 LQDA,Liquidia Corporation - Common Stock,NASDAQ,common_stock,0001819576
 LQDT,"Liquidity Services, Inc. - Common Stock",NASDAQ,common_stock,0001235468
 LRCX,Lam Research Corporation - Common Stock,NASDAQ,common_stock,0000707549
-LRE,"Lead Real Estate Co., Ltd - American Depositary Shares",NASDAQ,common_stock,0001888980
 LRMR,"Larimar Therapeutics, Inc. - Common Stock",NASDAQ,common_stock,0001374690
 LRN,"Stride, Inc. Common Stock",NYSE,common_stock,0001157408
 LSAK,"Lesaka Technologies, Inc. - Common Stock",NASDAQ,common_stock,0001041514
@@ -3198,7 +3192,6 @@ LUXE,"LuxExperience B.V. American Depositary Shares, each representing one Ordin
 LVLU,"Lulu's Fashion Lounge Holdings, Inc. - Common Stock",NASDAQ,common_stock,0001780201
 LVO,"LiveOne, Inc. - Common Stock",NASDAQ,common_stock,0001491419
 LVS,Las Vegas Sands Corp. Common Stock,NYSE,common_stock,0001300514
-LVWR,"LiveWire Group, Inc. Common Stock",NYSE,common_stock,0001898795
 LW,"Lamb Weston Holdings, Inc. Common Stock",NYSE,common_stock,0001679273
 LWAC,LightWave Acquisition Corp. - Class A Ordinary Shares,NASDAQ,common_stock,0002061379
 LWAY,"Lifeway Foods, Inc. - Common Stock",NASDAQ,common_stock,0000814586
@@ -3372,7 +3365,6 @@ MKL,Markel Group Inc. Common Stock,NYSE,common_stock,0001096343
 MKLY,McKinley Acquisition Corporation - Class A Ordinary Shares,NASDAQ,common_stock,0002067592
 MKSI,MKS Inc. - Common Stock,NASDAQ,common_stock,0001049502
 MKTW,"MarketWise, Inc. - Class A Common Stock",NASDAQ,common_stock,0001805651
-MKTX,"MarketAxess Holdings, Inc. - Common Stock",NASDAQ,common_stock,0001278021
 MKZR,"MacKenzie Realty Capital, Inc. - Common Stock",NASDAQ,common_stock,0001550913
 MLAA,Mountain Lake Acquisition Corp. II - Class A Ordinary Shares,NASDAQ,common_stock,0002094265
 MLAB,"Mesa Laboratories, Inc. - Common Stock",NASDAQ,common_stock,0000724004
@@ -3661,7 +3653,7 @@ NIO,"NIO Inc. American depositary shares, each  representing one Class A ordinar
 NIPG,NIP Group Inc. - American Depositary Shares,NASDAQ,common_stock,0001966233
 NIQ,NIQ Global Intelligence plc Ordinary Shares,NYSE,common_stock,0002054696
 NIU,Niu Technologies - American Depositary Shares,NASDAQ,common_stock,0001744781
-NIVF,NewGenIvf Group Limited - Class A Ordinary Shares,NASDAQ,common_stock,0001981662
+NIVF,NewGen Global Limited - Class A Ordinary Shares,NASDAQ,common_stock,0001981662
 NIXX,"Nixxy, Inc. - Common Stock",NASDAQ,common_stock,0001462223
 NJR,NewJersey Resources Corporation Common Stock,NYSE,common_stock,0000356309
 NKE,"Nike, Inc. Common Stock",NYSE,common_stock,0000320187
@@ -3772,6 +3764,7 @@ NTSK,"Netskope, Inc. - Class A Common Stock",NASDAQ,common_stock,0002063196
 NTST,NetSTREIT Corp. Common Stock,NYSE,common_stock,0001798100
 NTWK,NETSOL Technologies Inc. - Common Stock,NASDAQ,common_stock,0001039280
 NTWO,Newbury Street II Acquisition Corp - Class A Ordinary Shares,NASDAQ,common_stock,0002028027
+NTZ,Natuzzi S.p.A. American Depositary Shares (each representing five Ordinary Shares),NYSE,common_stock,0000900391
 NU,Nu Holdings Ltd. Class A Ordinary Shares,NYSE,common_stock,0001691493
 NUAI,"New Era Energy & Digital, Inc. - Common Stock",NASDAQ,common_stock,0002028336
 NUCL,Eagle Nuclear Energy Corp. - Common stock,NASDAQ,common_stock,0002089283
@@ -3839,6 +3832,7 @@ NZF,Nuveen Municipal Credit Income Fund,NYSE,common_stock,0001137887
 O,Realty Income Corporation Common Stock,NYSE,common_stock,0000726728
 OABI,"OmniAb, Inc. - Common Stock",NASDAQ,common_stock,0001846253
 OACC,Oaktree Acquisition Corp. III Life Sciences - Class A Ordinary Share,NASDAQ,common_stock,0002029769
+OAKH,Oak Hill Bio Inc. - Common Stock,NASDAQ,common_stock,
 OBA,Oxley Bridge Acquisition Limited - Class A Ordinary Shares,NASDAQ,common_stock,0002034313
 OBAI,"Our Bond, Inc. - Common Stock",NASDAQ,common_stock,0001756064
 OBDC,Blue Owl Capital Corporation Common Stock,NYSE,common_stock,0001655888
@@ -4135,7 +4129,7 @@ PHIN,PHINIA Inc. Common Stock,NYSE,common_stock,0001968915
 PHIO,Phio Pharmaceuticals Corp. - Common Stock,NASDAQ,common_stock,0001533040
 PHK,Pimco High Income Fund,NYSE,common_stock,0001219360
 PHM,"PulteGroup, Inc. Common Stock",NYSE,common_stock,0000822416
-PHOE,Phoenix Asia Holdings Limited - Ordinary Shares,NASDAQ,common_stock,0002035709
+PHOE,Phoenix Asia Holdings Limited - Class A Ordinary Shares,NASDAQ,common_stock,0002035709
 PHOS,First Phosphate Corp. - American Depositary Shares,NASDAQ,common_stock,0001490078
 PHR,"Phreesia, Inc. Common Stock",NYSE,common_stock,0001412408
 PHUN,"Phunware, Inc. - Common Stock",NASDAQ,common_stock,0001665300
@@ -4374,7 +4368,6 @@ QXO,"QXO, Inc. Common Stock",NYSE,common_stock,0001236275
 R,"Ryder System, Inc. Common Stock",NYSE,common_stock,0000085961
 RA,Brookfield Real Assets Income Fund Inc. Common Stock,NYSE,common_stock,0001655099
 RAC,Rithm Acquisition Corp. Class A Ordinary Shares,NYSE,common_stock,0002047497
-RACC,Research Alliance Corporation III - Class A Ordinary Shares,NASDAQ,common_stock,0002118032
 RACD,Research Alliance Corporation IV - Class A Ordinary Shares,NASDAQ,common_stock,0002137777
 RACE,Ferrari N.V. Common Shares,NYSE,common_stock,0001648416
 RACV,Research Alliance Corporation V - Ordinary Shares,NASDAQ,common_stock,0002137779
@@ -4763,7 +4756,7 @@ SIGA,SIGA Technologies Inc. - Common Stock,NASDAQ,common_stock,0001010086
 SIGI,"Selective Insurance Group, Inc. - Common Stock",NASDAQ,common_stock,0000230557
 SII,Sprott Inc. Common Shares,NYSE,common_stock,0001512920
 SILC,Silicom Ltd - Ordinary Shares,NASDAQ,common_stock,0000916793
-SILO,"Silo Pharma, Inc. - Common Stock",NASDAQ,common_stock,0001514183
+SILO,"Silo Innovations, Inc. - Common Stock",NASDAQ,common_stock,0001514183
 SIM,"Grupo Simec, S.A.B. de C.V. American Depositary Shares",NYSE American,common_stock,0000887153
 SIMA,SIM Acquisition Corp. I - Class A Ordinary Shares,NASDAQ,common_stock,0002014982
 SIMO,"Silicon Motion Technology Corporation - American Depositary Shares, each representing four ordinary shares",NASDAQ,common_stock,0001329394
@@ -4937,7 +4930,7 @@ SRRK,Scholar Rock Holding Corporation - Common Stock,NASDAQ,common_stock,0001727
 SRTA,"Strata Critical Medical, Inc. - Class A Common Stock",NASDAQ,common_stock,0001779128
 SRTM,Stratum Holdings Corp. - Common Stock,NASDAQ,common_stock,0001879403
 SRTS,"Sensus Healthcare, Inc. - Common Stock",NASDAQ,common_stock,0001494891
-SRV,NXG Cushing Midstream Energy Fund Common Shares of Beneficial Interest,NYSE,common_stock,0001400897
+SRV,NXG Cushing Energy Infrastructure Fund Common Shares of Beneficial Interest,NYSE,common_stock,0001400897
 SRXH,SRX Global Inc. Common Stock,NYSE American,common_stock,0001471727
 SRZN,"Surrozen, Inc. - Common Stock",NASDAQ,common_stock,0001824893
 SSAC,SPACSphere Acquisition Corp. - Class A Ordinary Shares,NASDAQ,common_stock,0002081300
@@ -5711,7 +5704,7 @@ WTF,Waton Financial Limited - Ordinary Shares,NASDAQ,common_stock,0001987363
 WTFC,Wintrust Financial Corporation - Common Stock,NASDAQ,common_stock,0001015328
 WTG,Wintergreen Acquisition Corp. - Ordinary Shares,NASDAQ,common_stock,0002053927
 WTI,"W&T Offshore, Inc. Common Stock",NYSE,common_stock,0001288403
-WTM,"White Mountains Insurance Group, Ltd. Common Stock",NYSE,common_stock,0000776867
+WTM,"White Mountains Insurance Group, Ltd. Common Stock",NYSE,common_stock,
 WTRG,"Essential Utilities, Inc. Common Stock",NYSE,common_stock,0000078128
 WTS,"Watts Water Technologies, Inc. Class A Common Stock",NYSE,common_stock,0000795403
 WTTR,"Select Water Solutions, Inc. Class A common stock",NYSE,common_stock,0001693256
@@ -5768,7 +5761,6 @@ XPEV,"XPeng Inc. American depositary shares, each representing two Class A ordin
 XPL,Solitario Resources Corp. Common Stock,NYSE American,common_stock,0000917225
 XPO,"XPO, Inc. Common Stock",NYSE,common_stock,0001166003
 XPOF,"Xponential Fitness, Inc. Class A Common Stock",NYSE,common_stock,0001802156
-XPON,"Expion Energy, Inc. - Common Stock",NASDAQ,common_stock,0001894954
 XPRO,Expro Ltd Ordinary Shares,NYSE,common_stock,0002126198
 XRAY,DENTSPLY SIRONA Inc. - Common Stock,NASDAQ,common_stock,0000818479
 XRN,Chiron Real Estate Inc. Common Stock,NYSE,common_stock,0001533615
